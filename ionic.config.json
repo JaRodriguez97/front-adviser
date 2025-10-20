@@ -1,0 +1,7 @@
+{
+  "name": "adviser",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

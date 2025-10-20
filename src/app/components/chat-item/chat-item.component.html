@@ -1,0 +1,13 @@
+<!-- <ion-item [detail]="true" (click)="handleClick()"> -->
+<ion-item [detail]="true">
+  <ion-label class="ion-text-wrap">
+    <h2>{{ chat.sender }}</h2>
+    <p>{{ chat.lastMessage?.text }}</p>
+    <p>
+      <small>{{ chat.lastMessage?.time | date: "short" }}</small>
+    </p>
+  </ion-label>
+  <ion-badge slot="end" *ngIf="chat.unreadCount > 0">
+    {{ chat.unreadCount }}
+  </ion-badge>
+</ion-item>

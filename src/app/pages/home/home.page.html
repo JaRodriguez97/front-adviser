@@ -1,0 +1,44 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Monitor de WhatsApp</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="service-status">
+    <ion-button
+      expand="block"
+      (click)="verificar()"
+      [color]="isListenerEnabled ? 'success' : 'primary'"
+      class="status-button"
+    >
+      <ion-icon
+        [name]="isListenerEnabled ? 'checkmark-circle' : 'alert-circle'"
+        slot="start"
+      >
+      </ion-icon>
+      {{ isListenerEnabled ? 'Servicio Activo' : 'Activar Monitoreo' }}
+    </ion-button>
+  </div>
+
+  <!-- <div class="messages-container">
+    <ion-list lines="full">
+      <ion-list-header>
+        <ion-label>
+          <h1>Chats</h1>
+        </ion-label>
+      </ion-list-header>
+
+      <app-chat-item
+        *ngFor="let chat of chats"
+        [chat]="chat"
+      ></app-chat-item>
+
+      <ion-item *ngIf="chats.length === 0">
+        <ion-label class="ion-text-center">
+          <p>No hay chats aún</p>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+  </div> -->
+</ion-content>
